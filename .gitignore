@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.env
+server/src/data/nexus-db.json
